@@ -8,7 +8,7 @@ var isRotationStoppedCompletely = false;
 var randomimages = [];
 
 const jsonFiles = [
-    'live_tour/_data.json'
+    'live-tour/_data.json'
 ];
 
 async function loadImagesFromJSON() {
@@ -22,7 +22,7 @@ async function loadImagesFromJSON() {
 
         const results = await Promise.all(fetchPromises);
 
-        const allowedCategories = ['travel_record', 'heart_bookmark']; 
+        const allowedCategories = ['travel-record', 'heart-bookmark']; 
 
         randomimages = results.flatMap(data =>
             Object.entries(data).flatMap(([categoryName, categoryArray]) => {
